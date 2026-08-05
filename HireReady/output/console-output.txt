@@ -1,0 +1,24 @@
+Candidate Name: Nishant
+Candidate Registration No: 122
+Candidate Degree Name: Btech
+Candidate graduation year: 2026
+Candidate degree Percentage: 80.0
+Candidate active Backlogs: 0
+Aptitude total questions: 70
+Aptitude correct answers: 65
+Coding total test cases: 4
+total passed cases: 3
+Communication Scores: 60
+Project status: true
+Profile verified: true
+*****************************************************************************************************************
+Degree eligibility: true
+Backlog eligibility: true
+Graduation Year eligibility: true
+Aptitude eligibility: true
+Coding eligibility: true
+Communication eligibility: true
+Project eligibility: true
+Profile eligibility: true
+******************************************************************************************************************
+You are eligible to apply
